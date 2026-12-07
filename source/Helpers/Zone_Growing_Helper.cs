@@ -5,7 +5,7 @@ namespace ToggleHarvest.Helpers;
 
 public static class Zone_Growing_Helper
 {
-  private static readonly HashSet<Zone_Growing> Disallowed = new();
+  private static readonly HashSet<Zone_Growing> Disallowed = [];
 
   public static void Reset() => Disallowed.Clear();
 

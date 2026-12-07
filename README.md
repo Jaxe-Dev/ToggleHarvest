@@ -1,7 +1,7 @@
 # Toggle Harvest
-![Mod Version](https://img.shields.io/badge/Mod_Version-1.10-blue.svg)
-![RimWorld Version](https://img.shields.io/badge/Built_for_RimWorld-1.6-blue.svg)
-![Harmony Version](https://img.shields.io/badge/Powered_by_Harmony-2.3.6-blue.svg)\
+![Mod Version](https://img.shields.io/badge/Mod_Version-1.11-blue.svg)
+![RimWorld Version](https://img.shields.io/badge/Built_for_RimWorld-1.7-blue.svg)
+![Harmony Version](https://img.shields.io/badge/Powered_by_Harmony-3.0.0-blue.svg)\
 ![Steam Downloads](https://img.shields.io/steam/downloads/1499848654?colorB=blue&label=Steam+Downloads)
 ![GitHub Downloads](https://img.shields.io/github/downloads/Jaxe-Dev/ToggleHarvest/total.svg?colorB=blue&label=GitHub+Downloads)
 

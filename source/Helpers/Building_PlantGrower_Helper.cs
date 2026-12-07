@@ -5,7 +5,7 @@ namespace ToggleHarvest.Helpers;
 
 public static class Building_PlantGrower_Helper
 {
-  private static readonly HashSet<Building_PlantGrower> Disallowed = new();
+  private static readonly HashSet<Building_PlantGrower> Disallowed = [];
 
   public static void Reset() => Disallowed.Clear();
 
